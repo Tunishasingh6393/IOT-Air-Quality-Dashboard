@@ -1,0 +1,6 @@
+{
+  "name": "IoT Air Quality Dashboard",
+  "description": "An interactive digital showroom and real-time simulator for an IoT-based sensor network tracking CO2, CO, PM2.5, Temperature, and Humidity. Includes comprehensive circuit models, firmware, Python simulations, and placement interview prep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Simulated telemetry logs (should be kept local)
+data/*.csv
+reports/*.txt

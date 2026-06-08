@@ -1,0 +1,6 @@
+# Python libraries required for IoT Simulation & Local Analysis
+paho-mqtt>=1.6.1
+pandas>=2.0.0
+matplotlib>=3.7.1
+numpy>=1.24.0
+pyserial>=3.5
